@@ -1,0 +1,9 @@
+node_modules/
+config/config.json
+data/
+logs/
+.env
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,46 @@
+{
+  "displayTimeZone": "Asia/Shanghai",
+  "pollIntervalSeconds": 10,
+  "codex": {
+    "enabled": true,
+    "executable": "",
+    "requestTimeoutMs": 30000,
+    "pollIntervalSeconds": 45,
+    "autoReset": {
+      "enabled": true,
+      "minBeforeUsedPercent": 10,
+      "minDropPoints": 10,
+      "maxAfterUsedPercent": 35,
+      "earlyToleranceSeconds": 120,
+      "resetTimeJitterSeconds": 120
+    }
+  },
+  "tibo": {
+    "enabled": true,
+    "url": "https://codex-reset.com/api/timeline",
+    "proxy": "",
+    "requestTimeoutMs": 20000,
+    "pollIntervalSeconds": 60,
+    "includeHints": true,
+    "includeTypes": ["reset", "credits"],
+    "userAgent": "CuisTreX-codex-reset-notifier/1.0 (+https://github.com/CuisTreX/codex-reset-qq-notifier)"
+  },
+  "qq": {
+    "enabled": true,
+    "snowlumaConfigDir": "D:/Programs/SnowLuma/config",
+    "senderUin": "YOUR_SMALL_QQ_NUMBER",
+    "recipientUin": "YOUR_MAIN_QQ_NUMBER",
+    "requestTimeoutMs": 8000,
+    "retryBaseSeconds": 15,
+    "retryMaxSeconds": 300
+  },
+  "health": {
+    "codexFailureAlertAfter": 3,
+    "notifyOnFailure": true,
+    "failureReminderMinutes": 360
+  },
+  "storage": {
+    "dataDir": "data",
+    "logDir": "logs"
+  }
+}

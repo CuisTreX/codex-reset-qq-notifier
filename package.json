@@ -1,0 +1,24 @@
+{
+  "name": "codex-reset-qq-notifier",
+  "version": "1.0.0",
+  "description": "Read-only Codex reset card and quota window monitor with QQ OneBot private-message alerts.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": "CuisTreX",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "start": "node src/daemon.mjs",
+    "once": "node scripts/run-once.mjs",
+    "status": "node scripts/status.mjs",
+    "ensure": "node scripts/ensure-running.mjs",
+    "test": "node --test test/app.test.mjs test/codex-detect.test.mjs test/config.test.mjs test/qq-onebot.test.mjs test/tibo.test.mjs",
+    "test-qq": "node scripts/test-qq.mjs",
+    "selftest-e2e": "node scripts/selftest-e2e.mjs --real-qq"
+  },
+  "dependencies": {
+    "undici": "^8.14.1"
+  }
+}
